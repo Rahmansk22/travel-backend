@@ -1,0 +1,139 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "id": "2",
+      "name": "Bhai",
+      "email": "bhai@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "3",
+      "name": "Asha",
+      "email": "asha@gmail.com",
+      "password": "pass123"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "1",
+      "name": "Goa",
+      "country": "India",
+      "category": "Beach",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+      "description": "Goa is famous for its beaches, nightlife, and Portuguese architecture.",
+      "bestTimeToVisit": "November to February",
+      "duration": "3-5 Days",
+      "rating": 4.7,
+      "price": 15000,
+      "language": "Konkani",
+      "currency": "INR",
+      "famousFor": "Beaches and Water Sports",
+      "weather": "24°C - 32°C",
+      "attractions": [
+        "Baga Beach",
+        "Calangute Beach",
+        "Dudhsagar Falls",
+        "Fort Aguada"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Manali",
+      "country": "India",
+      "category": "Hill Station",
+      "budget": "Low",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+      "description": "Manali is a beautiful hill station surrounded by snow-capped mountains.",
+      "bestTimeToVisit": "October to June",
+      "duration": "4-6 Days",
+      "rating": 4.8,
+      "price": 12000,
+      "language": "Hindi",
+      "currency": "INR",
+      "famousFor": "Adventure Sports",
+      "weather": "-2°C to 20°C",
+      "attractions": [
+        "Solang Valley",
+        "Rohtang Pass",
+        "Hadimba Temple",
+        "Mall Road"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Kerala",
+      "country": "India",
+      "category": "Nature",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+      "description": "Kerala is known for its backwaters, greenery, and houseboats.b",
+      "bestTimeToVisit": "September to March",
+      "duration": "5-7 Days",
+      "rating": 4.9,
+      "price": 18000,
+      "language": "Malayalam",
+      "currency": "INR",
+      "famousFor": "Backwaters",
+      "weather": "23°C - 31°C",
+      "attractions": [
+        "Alleppey",
+        "Munnar",
+        "Thekkady",
+        "Kochi"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Ooty",
+      "country": "India",
+      "category": "Hill Station",
+      "budget": "Low",
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "description": "Ooty is a scenic hill station famous for tea plantations.",
+      "bestTimeToVisit": "Throughout the Year",
+      "duration": "3-4 Days",
+      "rating": 4.5,
+      "price": 9000,
+      "language": "Tamil",
+      "currency": "INR",
+      "famousFor": "Tea Gardens",
+      "weather": "12°C - 22°C",
+      "attractions": [
+        "Ooty Lake",
+        "Botanical Garden",
+        "Doddabetta Peak",
+        "Tea Museum"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Leh Ladakh",
+      "country": "India",
+      "category": "Adventure",
+      "budget": "High",
+      "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429",
+      "description": "Leh Ladakh offers breathtaking landscapes and thrilling road trips.",
+      "bestTimeToVisit": "May to September",
+      "duration": "7-10 Days",
+      "rating": 4.9,
+      "price": 30000,
+      "language": "Ladakhi",
+      "currency": "INR",
+      "famousFor": "Road Trips",
+      "weather": "-5°C to 20°C",
+      "attractions": [
+        "Pangong Lake",
+        "Nubra Valley",
+        "Magnetic Hill",
+        "Shanti Stupa"
+      ]
+    }
+  ]
+}
